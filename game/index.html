@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunnybrook Garden — a gardening game</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>🌻 Sunnybrook Garden</h1>
+    <div class="stat"><span class="label">Coins</span><b id="coins">$12</b></div>
+    <div class="stat"><span class="label" id="dayLabel">Day 1 / 32</span><b id="seasonLabel">Spring · Day 1 of 8</b></div>
+    <div class="stat"><span class="label">Weather</span><b id="weatherLabel">☀️ Sunny</b></div>
+    <div class="header-btns">
+      <button id="muteBtn">🔊 Sound</button>
+      <button id="helpBtn">❓ How to play</button>
+    </div>
+  </header>
+
+  <div id="middle">
+    <div id="gardenWrap">
+      <canvas id="garden" width="760" height="560"></canvas>
+      <div id="toolbar"></div>
+      <div id="messageBar"><span id="message">Welcome to Sunnybrook!</span></div>
+    </div>
+
+    <aside id="sidebar">
+      <section>
+        <h2>📅 Season calendar</h2>
+        <div id="calendar"></div>
+      </section>
+      <section>
+        <h2>🚿 Watering can</h2>
+        <div id="waterBar"><div id="waterFill"></div></div>
+        <div class="row"><span id="waterLabel">10 / 10</span><button id="wellBtn">Refill at the well</button></div>
+        <p class="hint">Click the stone well in the garden, or press R.</p>
+      </section>
+      <section>
+        <h2>🌱 Seed shop</h2>
+        <div id="shop"></div>
+      </section>
+      <section>
+        <h2>🧺 Harvest basket</h2>
+        <div id="harvestList"></div>
+        <p class="hint" id="harvestCount">0 crops · $0 earned</p>
+      </section>
+      <button id="endDayBtn">🌙 End day (Space)</button>
+      <p class="hint">Watered crops grow overnight — twice as fast in their favourite season. Two dry days and a crop withers.</p>
+    </aside>
+  </div>
+
+  <footer>Grow the richest garden in 32 days. Keys: 1 hand · 2 can · 3–7 seeds · Space end day · R refill · M mute.</footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
